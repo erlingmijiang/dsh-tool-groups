@@ -20,11 +20,10 @@ pnpm-debug.log*
 dist/
 *.tgz
 *.zip
+*.rar
 *.asar
 
-# ── 运行时数据 ─────────────────────────────────────
-# 真实配置在 <DSH_HOME>/dsh-tool-groups/config.json，不在仓库里；
-# 这里兜底，防止有人把本地配置/会话日志复制进来。
+# ── DSH 运行时数据（配置在 <DSH_HOME>，不进仓库）────
 .dsh/
 config.json
 *.local.json
@@ -41,6 +40,8 @@ temp/
 *.p12
 *.pfx
 *.crt
+github-key
+npm-key.txt
 
 # ── 本机参考资料/工具（不随插件分发）──────────────
 ref/

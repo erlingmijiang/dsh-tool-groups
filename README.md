@@ -1,3 +1,5 @@
+[以下内容由deepseek harness编写]
+
 # dsh-tool-groups
 
 > **致敬 AgentScope：本插件的工具组机制来自这个宝藏库。**

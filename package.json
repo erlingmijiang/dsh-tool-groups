@@ -1,11 +1,33 @@
 {
   "name": "dsh-tool-groups",
-  "version": "0.1.0",
-  "description": "按需加载的工具组：把 MCP 工具与技能编组，Agent 先 load 再调用，默认不占系统提示。灵感来自 AgentScope。",
-  "private": true,
+  "version": "1.0.0",
+  "description": "DeepSeek Harness 按需加载的工具组：把 MCP 工具与技能编组，Agent 先 load 再调用，默认不占系统提示。",
   "license": "MIT",
   "type": "module",
   "main": "index.js",
+  "author": "ELMJ <djp175@126.com>",
+  "keywords": [
+    "dsh",
+    "dsh-plugins",
+    "deepseek-harness",
+    "deepseek-harness-plugin",
+    "tool-groups",
+    "mcp",
+    "skills",
+    "context",
+    "token"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/erlingmijiang/dsh-tool-groups.git"
+  },
+  "homepage": "https://github.com/erlingmijiang/dsh-tool-groups#readme",
+  "bugs": {
+    "url": "https://github.com/erlingmijiang/dsh-tool-groups/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
@@ -19,8 +41,12 @@
     "cordis.patch.yml",
     "locale/*.json",
     "docs",
-    "icon.svg"
+    "icon.svg",
+    "README.md"
   ],
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
@@ -29,8 +55,5 @@
       "platform": "web",
       "inject": []
     }
-  },
-  "engines": {
-    "dsh": ">=0.2.0"
   }
 }
