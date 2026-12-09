@@ -1,6 +1,6 @@
 {
   "name": "dsh-tool-groups",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "DeepSeek Harness 按需加载的工具组：把 MCP 工具与技能编组，Agent 先 load 再调用，默认不占系统提示。",
   "license": "MIT",
   "type": "module",

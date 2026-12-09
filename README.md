@@ -57,9 +57,28 @@ dsh-tool-groups 是 DeepSeek Harness 的本地插件。它把可选的 MCP 工�
 
 ### 1. 安装
 
-把本目录作为**本地 bundle** 装进你的 DSH profile（不同 DSH 版本的入口可能不同；本机用 DSH 的 `plugin_manager` 以本地 bundle 方式 link）。核心是让 profile 的 Loader 里出现一行 `dsh-tool-groups`，并加载 `index.js` 与 `client.js`。
+<!-- dsh-plugin-upload:install:start -->
 
-依赖：DSH `>= 0.2.0`（`package.json` 的 `engines.dsh`）。
+从 npm 下载：
+
+```bash
+npm install dsh-tool-groups
+```
+
+在 DSH 中安装并启用（DSH 会通过 npm registry / pnpm 把包装进当前 profile）：
+
+```bash
+plugin_manager install_bundle target="dsh-tool-groups"
+plugin_manager set_plugin target="include:dsh-tool-groups" enabled=true
+```
+
+要求 DSH `>=0.2.0`（`engines.dsh`）。
+
+安装后如界面未刷新，重开 DSH 窗口或刷新页面。
+
+npm 页面：<https://www.npmjs.com/package/dsh-tool-groups>
+
+<!-- dsh-plugin-upload:install:end -->
 
 ### 2. 启用
 
